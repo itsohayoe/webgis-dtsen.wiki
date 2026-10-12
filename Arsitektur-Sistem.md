@@ -1,5 +1,3 @@
-# Arsitektur Sistem
-
 ## 1. Gambaran Arsitektur
 
 WebGIS DTSEN dikembangkan sebagai aplikasi berbasis web yang menghubungkan proses pengolahan data, penyimpanan hasil pengolahan, dan penyajian informasi melalui antarmuka peta serta tabel. Sistem terdiri atas pipeline pengolahan data berbasis Python dan aplikasi WebGIS yang menggunakan frontend Vue.js serta backend Kotlin dengan Ktor.
