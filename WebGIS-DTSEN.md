@@ -1,5 +1,3 @@
-# WebGIS DTSEN
-
 ## 1. Gambaran Umum
 
 WebGIS DTSEN merupakan aplikasi berbasis web yang dikembangkan untuk menyajikan hasil pengolahan data DTSEN dalam bentuk visualisasi spasial dan informasi rekomendasi bantuan sosial. Sistem ini membantu pengguna memahami persebaran keluarga berdasarkan profil deprivasi multidimensi, melihat konsentrasi wilayah dengan karakteristik tertentu, serta menelusuri rekomendasi program bantuan berdasarkan kondisi keluarga.
