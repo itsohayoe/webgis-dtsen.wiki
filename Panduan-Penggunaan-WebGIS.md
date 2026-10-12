@@ -1,33 +1,39 @@
 ## 1. Tujuan
 
-Halaman ini menjelaskan penggunaan fitur utama WebGIS DTSEN untuk meninjau ringkasan data, mengamati pola konsentrasi wilayah, serta melihat informasi rekomendasi bantuan. Hasil yang ditampilkan mengikuti data yang tersedia pada lingkungan aplikasi yang sedang digunakan.
+Halaman ini menjelaskan penggunaan fitur utama WebGIS DTSEN untuk meninjau hasil pengolahan dan rekomendasi program bantuan. Tampilan serta data yang tersedia mengikuti lingkungan aplikasi yang sedang digunakan.
 
 ## 2. Beranda
 
-Halaman Beranda menyajikan ringkasan statistik pengolahan data dan informasi rekomendasi bantuan. Pengguna dapat memanfaatkan ringkasan tersebut untuk memperoleh gambaran umum sebelum melakukan penelusuran melalui peta atau tabel.
+Beranda menyajikan ringkasan statistik hasil pengolahan. Pengguna dapat memanfaatkan informasi tersebut untuk memperoleh gambaran umum sebelum melakukan penelusuran melalui peta atau tabel.
 
-Angka yang ditampilkan perlu dibaca dengan memperhatikan cakupan data dan filter yang sedang diterapkan.
+Saat membaca ringkasan, perhatikan cakupan data dan filter yang sedang aktif. Angka statistik perlu dipahami sesuai definisi perhitungan yang diterapkan pada aplikasi.
 
 ## 3. Peta Konsentrasi
 
-Peta Konsentrasi digunakan untuk mengamati pola konsentrasi berdasarkan hasil analisis spasial yang diterapkan pada sistem. Visualisasi membantu pengguna melihat perbedaan pola antardaerah dalam cakupan wilayah yang tersedia.
+Peta Konsentrasi digunakan untuk mengamati pola konsentrasi spasial berdasarkan metode analisis yang diterapkan pada sistem. Peta membantu pengguna melihat perbedaan pola antardaerah dalam cakupan data yang tersedia.
 
-Pada lingkungan demo provinsi, peta dapat digunakan untuk mengamati dan membandingkan pola konsentrasi di antara wilayah yang tercakup dalam data. Interpretasi hasil perlu mempertimbangkan indikator, metode analisis, dan cakupan data yang digunakan.
+Pada lingkungan demo provinsi, pengguna dapat membandingkan pola konsentrasi antarwilayah yang tercakup. Hasil tersebut perlu ditafsirkan sesuai indikator, metode perhitungan, tingkat wilayah, dan cakupan dataset yang digunakan.
 
 ## 4. Peta Rekomendasi
 
-Peta Rekomendasi digunakan untuk menelusuri informasi rekomendasi bantuan berdasarkan wilayah yang ditampilkan. Pengguna dapat memilih wilayah pada peta untuk melihat informasi yang disediakan sistem, sesuai fitur yang tersedia pada aplikasi.
+Peta Rekomendasi digunakan untuk menelusuri informasi rekomendasi bantuan berdasarkan wilayah yang ditampilkan. Pengguna dapat memilih wilayah pada peta untuk melihat informasi yang disediakan oleh aplikasi.
 
-Informasi rekomendasi merupakan hasil pemetaan profil deprivasi keluarga terhadap aturan program bantuan. Hasil tersebut menjadi bahan pendukung analisis dan tidak menggantikan keputusan resmi penetapan penerima bantuan.
+Informasi yang muncul bergantung pada data dan fungsi interaksi yang diterapkan. Hasil rekomendasi merupakan bahan pendukung analisis dan bukan keputusan final penetapan penerima bantuan.
 
 ## 5. Tabel Rekomendasi
 
-Tabel Rekomendasi menyajikan informasi rekomendasi bantuan dalam bentuk tabel sehingga pengguna dapat menelusuri hasil pengolahan secara lebih terstruktur. Gunakan fasilitas pencarian dan filter yang tersedia untuk mempersempit informasi sesuai kebutuhan analisis.
+Tabel Rekomendasi menyajikan hasil pengolahan dalam bentuk tabel. Pengguna dapat memanfaatkan tabel untuk menelusuri informasi rekomendasi dan menggunakan fasilitas pencarian atau filter yang tersedia.
 
-Pastikan filter yang aktif telah sesuai sebelum membaca angka ringkasan atau menarik kesimpulan dari data yang ditampilkan.
+Sebelum membaca hasil, pastikan pilihan filter dan kata kunci sesuai dengan kebutuhan analisis. Periksa pula apakah tabel menampilkan data pada tingkat keluarga atau tingkat wilayah.
 
 ## 6. Perbedaan Lingkungan Aplikasi
 
-WebGIS Nasional digunakan untuk menyajikan hasil pengolahan pada cakupan nasional, sedangkan WebGIS Provinsi merupakan lingkungan demo dengan data lebih lengkap pada dua provinsi terpilih.
+WebGIS Nasional digunakan untuk menyajikan hasil pengolahan pada cakupan nasional sesuai data yang tersedia. WebGIS Provinsi digunakan sebagai lingkungan demo dengan data lebih lengkap pada dua provinsi terpilih.
 
-Kelengkapan dan cakupan data kedua lingkungan berbeda. Karena itu, hasil statistik dan visualisasi dari kedua aplikasi tidak dapat dibandingkan secara langsung tanpa mempertimbangkan perbedaan sumber dan cakupan data.
+Perbedaan cakupan dan kelengkapan data dapat memengaruhi angka statistik serta pola pada peta. Hasil dari kedua lingkungan tidak dapat dibandingkan secara langsung tanpa memperhatikan perbedaan dataset.
+
+## 7. Interpretasi Hasil
+
+Visualisasi spasial membantu pengguna memahami pola distribusi data, tetapi tidak dengan sendirinya menjelaskan penyebab suatu pola. Kesimpulan analitis perlu mempertimbangkan definisi indikator, metode perhitungan, kelengkapan data, dan konteks wilayah.
+
+Rekomendasi yang ditampilkan merupakan hasil penerapan aturan sistem terhadap profil deprivasi keluarga. Penetapan penerima bantuan tetap mengikuti ketentuan dan kewenangan instansi yang berwenang.
